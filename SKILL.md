@@ -177,3 +177,6 @@ not single posts.
 - Analysis of her posting patterns: http://fyden.co/linkedin-creators/lara-acosta
 - Strategy summary: https://postinstantly.com/guides/lara-acosta-linkedin
 - Playbook interview summary: https://callummcdonnell.substack.com/p/meet-the-fastest-growing-creator
+
+## Open loops v2 (all platforms incl. blog)
+Every sentence a hook: complete sentence, incomplete thought. 1-2 line paragraphs. Close biggest loop last. Incomplete agreement drives comments. Seed first conversation with 1-2 people. Reopen loop in own first comment. OPEN gap -> BUILD proof -> CLOSE clarity. Blog: direct answer top, loops in subheads, PS next loop.
